@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Toolkit – Student Dashboard</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+  <div class="wrap">
+    <div class="logo"><span class="mark">DT</span> Digital Toolkit</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="student-dashboard.html">Student</a>
+      <a href="teacher-dashboard.html">Teacher</a>
+      <a href="vocabulary.html">Vocabulary</a>
+      <a href="grammar.html">Grammar</a>
+      <a href="reading.html">Reading</a>
+      <a href="writing.html">Writing</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+<section class="grid cols-3">
+  <div class="card">
+    <h2>Overall Progress</h2>
+    <div class="progress mt-8"><span style="width:78%"></span></div>
+    <p class="mt-8"><span class="badge ok">On Track</span></p>
+  </div>
+  <div class="card">
+    <h3>Module Completion</h3>
+    <table class="table">
+      <tr><th>Module</th><th>Completion</th><th>Status</th></tr>
+      <tr><td>Vocabulary</td><td>85%</td><td><span class="badge ok">Good</span></td></tr>
+      <tr><td>Grammar</td><td>78%</td><td><span class="badge warn">Practice</span></td></tr>
+      <tr><td>Reading</td><td>92%</td><td><span class="badge ok">Excellent</span></td></tr>
+      <tr><td>Writing</td><td>73%</td><td><span class="badge warn">Needs Work</span></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h3>Quick Links</h3>
+    <div class="flex"><a class="btn" href="vocabulary.html">Continue Vocabulary</a><a class="btn" href="writing.html">Write Now</a></div>
+  </div>
+</section>
+</main>
+  <footer class="container">© 2025–2026 Digital Toolkit • MELCs‑aligned • Demo prototype</footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
