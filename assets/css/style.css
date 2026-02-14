@@ -1,0 +1,54 @@
+
+/* Digital Toolkit – Shared Styles */
+:root{
+  --brand:#003366;
+  --accent:#0066cc;
+  --muted:#6b7280;
+  --bg:#f4f6fa;
+  --card:#ffffff;
+  --ok:#10b981;
+  --warn:#f59e0b;
+  --bad:#ef4444;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#111}
+body{background:var(--bg)}
+header{
+  background:var(--brand);color:#fff;padding:20px 16px;position:sticky;top:0;z-index:10
+}
+header .wrap{max-width:1100px;margin:0 auto;display:flex;gap:16px;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo .mark{width:28px;height:28px;background:#fff;color:var(--brand);display:grid;place-items:center;border-radius:6px;font-size:14px}
+nav a{color:#cfe6ff;text-decoration:none;margin:0 10px;padding:6px 8px;border-radius:6px}
+nav a.active, nav a:hover{background:#0b4d99;color:#fff}
+
+.container{max-width:1100px;margin:24px auto;padding:0 16px}
+.grid{display:grid;gap:16px}
+.grid.cols-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.07);padding:18px}
+.card h2{margin:0 0 8px;color:var(--brand)}
+.card h3{margin:10px 0 8px;color:var(--brand)}
+.btn{background:var(--accent);color:#fff;border:none;border-radius:8px;padding:10px 14px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.secondary{background:#334155}
+.btn.ghost{background:transparent;border:1px solid var(--accent);color:var(--accent)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;color:#fff}
+.badge.ok{background:var(--ok)}
+.badge.warn{background:var(--warn)}
+.badge.bad{background:var(--bad)}
+
+.table{width:100%;border-collapse:collapse;margin:10px 0}
+.table th,.table td{border:1px solid #ddd;padding:10px;text-align:center}
+.table th{background:#eef4ff}
+
+.progress{height:10px;background:#e5e7eb;border-radius:999px;overflow:hidden}
+.progress > span{display:block;height:100%;background:var(--accent)}
+
+footer{margin:40px 0 20px;color:var(--muted);text-align:center}
+
+/* Utilities */
+.m-0{margin:0}.mt-8{margin-top:8px}.mt-12{margin-top:12px}.mt-16{margin-top:16px}.mt-24{margin-top:24px}
+.flex{display:flex;gap:10px;align-items:center}
+input[type=radio]{accent-color:var(--brand)}
+textarea{width:100%;min-height:160px;padding:10px;border:1px solid #d1d5db;border-radius:8px}
+pre.code{background:#0b1220;color:#e5e7eb;padding:12px;border-radius:8px;overflow:auto}
+.tooltip{border-bottom:1px dotted var(--brand);cursor:help}
